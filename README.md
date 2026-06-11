@@ -55,65 +55,76 @@ Dependencies are listed in `requirements.txt` and include:
 - `python-dotenv`
 - `aiohttp`, `pandas`, `tiktoken`, `rich`, `tenacity`, `orjson`, `pydantic`, `html5lib`
 
-## Setup
+📂 Project Structure
+ResearchFlow/
+│
+├── app.py
+├── pipeline.py
+├── agents.py
+├── tools.py
+├── requirements.txt
+├── .env
+└── README.md
+🛠️ Tech Stack
+Python
+LangChain
+OpenAI / OpenRouter
+Tavily Search API
+Streamlit
+BeautifulSoup
+Requests
+AWS EC2
+⚙️ Installation
 
-1. Clone or copy the repository into a local folder.
-2. Create and activate a Python virtual environment.
+Clone the repository:
 
-```bash
+git clone https://github.com/harshsaini1129/Multi_Agent_System.git
+cd Multi_Agent_System
+
+Create a virtual environment:
+
 python -m venv .venv
-.venv\Scripts\activate
-```
+source .venv/bin/activate
 
-3. Install dependencies:
+Install dependencies:
 
-```bash
 pip install -r requirements.txt
-```
 
-4. Create a `.env` file in the project root with:
+Create a .env file:
 
-```text
-OPENAI_API_KEY=your_openai_api_key
+OPENAI_API_KEY=your_api_key
 TAVILY_API_KEY=your_tavily_api_key
-```
-
-5. Confirm the environment is active and run the app.
-
-## Run the Streamlit App
-
-```bash
+▶️ Run Application
+Streamlit UI
 streamlit run app.py
-```
-
-Open the URL shown by Streamlit in your browser.
-
-## Run the Console Pipeline
-
-```bash
+Console Pipeline
 python pipeline.py
-```
+☁️ AWS Deployment
 
-This will prompt for a research topic and print the pipeline output to the terminal.
+This project has been successfully deployed on AWS EC2.
 
-## Notes
+Deployment workflow:
 
-- The app title and branding are set to **ResearchFlow**.
-- The Streamlit UI is styled with custom CSS in `app.py`.
-- Scraped page text is truncated at approximately 3000 characters.
-- The writer and critic chains rely on LangChain prompt templates configured in `agents.py`.
+GitHub
+   │
+   ▼
+AWS EC2
+   │
+   ▼
+Ubuntu Server
+   │
+   ▼
+Streamlit Application
 
-## Environment Variables
+Run on EC2:
 
-- `OPENAI_API_KEY` — API key for OpenAI-compatible calls.
-- `TAVILY_API_KEY` — API key for Tavily web search.
-
-## Troubleshooting
-
-- If the app still shows old branding, restart the Streamlit server and refresh the browser.
-- Use a valid `.env` file and activated virtual environment.
-- Ensure `tavily-python` and `requests` are installed correctly.
-
-## License
-
-No license is specified in this repository. Add one if you want to share or publish the project.
+streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+🔮 Future Improvements
+Multi-source research synthesis
+PDF report export
+Citation generation
+Research history tracking
+Vector database integration
+RAG-powered knowledge retrieval
+Docker deployment
+CI/CD pipeline
