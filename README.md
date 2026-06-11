@@ -55,9 +55,10 @@ Dependencies are listed in `requirements.txt` and include:
 - `python-dotenv`
 - `aiohttp`, `pandas`, `tiktoken`, `rich`, `tenacity`, `orjson`, `pydantic`, `html5lib`
 
-📂 Project Structure
+## Project Structure
+
+```text
 ResearchFlow/
-│
 ├── app.py
 ├── pipeline.py
 ├── agents.py
@@ -65,15 +66,19 @@ ResearchFlow/
 ├── requirements.txt
 ├── .env
 └── README.md
-🛠️ Tech Stack
-Python
-LangChain
-OpenAI / OpenRouter
-Tavily Search API
-Streamlit
-BeautifulSoup
-Requests
-AWS EC2
+`````
+
+## Tech Stack
+
+- Python
+- LangChain
+- OpenAI / OpenRouter
+- Tavily Search API
+- Streamlit
+- BeautifulSoup
+- Requests
+- AWS EC2
+
 ⚙️ Installation
 
 Clone the repository:
@@ -91,31 +96,23 @@ Install dependencies:
 pip install -r requirements.txt
 
 Create a .env file:
-
-OPENAI_API_KEY=your_api_key
-TAVILY_API_KEY=your_tavily_api_key
-▶️ Run Application
-Streamlit UI
-streamlit run app.py
-Console Pipeline
-python pipeline.py
 ☁️ AWS Deployment
 
 This project has been successfully deployed on AWS EC2.
 
 Deployment workflow:
-
+```text
 GitHub
-   │
-   ▼
+│
+▼
 AWS EC2
-   │
-   ▼
+│
+▼
 Ubuntu Server
-   │
-   ▼
+│
+▼
 Streamlit Application
-
+`````
 Run on EC2:
 
 streamlit run app.py --server.address 0.0.0.0 --server.port 8501
@@ -127,4 +124,5 @@ Research history tracking
 Vector database integration
 RAG-powered knowledge retrieval
 Docker deployment
+CI/CD pipeline
 CI/CD pipeline
