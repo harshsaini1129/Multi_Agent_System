@@ -117,6 +117,7 @@ Run on EC2:
 
 streamlit run app.py --server.address 0.0.0.0 --server.port 8501
 🔮 Future Improvements
+```text
 Multi-source research synthesis
 PDF report export
 Citation generation
@@ -126,3 +127,4 @@ RAG-powered knowledge retrieval
 Docker deployment
 CI/CD pipeline
 CI/CD pipeline
+`````
