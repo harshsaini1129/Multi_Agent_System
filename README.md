@@ -1,5 +1,6 @@
 # ResearchFlow
-
+## 🚀 Live Demo
+👉 [Click here to view the app](https://multiagentsystem-1129.streamlit.app/)
 ResearchFlow is a Streamlit-based multi-agent research assistant built with LangChain. It combines a search agent, a scraping reader agent, a report writer chain, and a critic chain to generate a structured research report from recent web content.
 
 ## Project Overview
